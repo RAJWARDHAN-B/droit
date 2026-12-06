@@ -2,6 +2,8 @@
 
 **Droit.ai** is a privacy-first legal intelligence platform built with a FastAPI backend and Next.js frontend.
 
+[View the architecture diagram](docs/architecture.md#system-overview).
+
 ---
 
 ## Features
